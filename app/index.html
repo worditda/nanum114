@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !! · usanamgaju114.com</title>
+<meta name="description" content="미국 14개 지역 + 캐나다 3개 지역의 내일 무료 식료품 나눔·무료 식사·건강 행사 안내. 전화 걸기와 길찾기가 바로 됩니다.">
+<meta name="theme-color" content="#101c40">
+<meta property="og:type" content="website">
+<meta property="og:title" content="미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!">
+<meta property="og:description" content="내일 열리는 무료 나눔·건강 행사 — 17개 지역, 전부 무료">
+<meta property="og:image" content="https://worditda.github.io/nanum114/app/og.jpg">
+<meta property="og:url" content="https://worditda.github.io/nanum114/app/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="무료나눔114">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<style>
+  :root{
+    --navy:#172a4a; --navy2:#101c40; --ink:#1e2d46; --gray:#58667a;
+    --bg:#eef2f8; --pink:#e9498a; --purple:#8b5cf6; --blue:#3b82f6;
+    --warn-bg:#fde8f1; --warn-fg:#be185d;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;}
+  .wrap{max-width:640px; margin:0 auto; padding-bottom:40px;}
+
+  header{
+    background:linear-gradient(160deg,#0d1834 0%, #172a4a 55%, #27356b 100%);
+    color:#fff; padding:26px 20px 22px; position:relative; overflow:hidden;
+  }
+  header::after{content:""; position:absolute; left:0; right:0; bottom:0; height:6px;
+    background:linear-gradient(90deg,var(--pink),var(--purple));}
+  .kicker{display:inline-block; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25);
+    padding:5px 12px; border-radius:999px; font-size:12.5px; font-weight:700; letter-spacing:.02em;}
+  h1{font-size:25px; line-height:1.32; margin:14px 0 8px; font-weight:800;}
+  .dateline{font-size:16.5px; font-weight:700; color:#cfe0ff;}
+  .dateline b{color:#fff;}
+  .sitepill{display:inline-block; margin-top:12px; background:linear-gradient(90deg,var(--pink),var(--purple));
+    color:#fff; font-weight:800; font-size:15px; padding:7px 16px; border-radius:999px; text-decoration:none;}
+  .total{margin-top:10px; font-size:13.5px; color:#aebfe2;}
+
+  .section-title{font-size:17px; font-weight:800; margin:22px 20px 10px; color:var(--navy);}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:0 16px;}
+  .region-btn{
+    display:block; text-align:left; background:#fff; border:1px solid #dde5f0; border-radius:16px;
+    padding:14px 14px 12px; cursor:pointer; box-shadow:0 2px 8px rgba(23,42,74,.06);
+    font-family:inherit; width:100%;
+  }
+  .region-btn:active{transform:scale(.98);}
+  .region-btn .brand{font-size:12px; font-weight:800; color:var(--purple); letter-spacing:.01em;}
+  .region-btn .rname{font-size:17.5px; font-weight:800; color:var(--navy); margin-top:2px; line-height:1.3;}
+  .region-btn .area{font-size:12.5px; color:var(--gray); margin-top:3px; line-height:1.35;}
+  .region-btn .cnt{display:inline-block; margin-top:8px; font-size:12px; font-weight:700; color:#fff;
+    background:linear-gradient(90deg,var(--pink),var(--purple)); padding:3px 10px; border-radius:999px;}
+  .region-btn.wide{grid-column:1 / -1;}
+
+  .backbar{position:sticky; top:0; z-index:5; background:rgba(238,242,248,.95); backdrop-filter:blur(6px);
+    padding:12px 16px 8px; display:flex; align-items:center; gap:10px;}
+  .backbtn{border:none; background:var(--navy); color:#fff; font-size:15px; font-weight:700;
+    padding:9px 16px; border-radius:999px; cursor:pointer; font-family:inherit;}
+  .backbar .rtitle{font-size:17px; font-weight:800; color:var(--navy);}
+  .backbar .rbrand{font-size:12px; font-weight:800; color:var(--purple);}
+
+  .cards{padding:6px 16px 0; display:flex; flex-direction:column; gap:14px;}
+  .card{background:#fff; border-radius:18px; padding:16px 16px 14px; box-shadow:0 3px 12px rgba(23,42,74,.08);
+    border-left:6px solid var(--purple); position:relative;}
+  .card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
+  .card .time{font-size:16.5px; font-weight:800; color:var(--pink); line-height:1.35;}
+  .card .badge{flex:none; font-size:12px; font-weight:800; color:#5b21b6; background:#ede9fe;
+    padding:5px 11px; border-radius:999px;}
+  .card h3{font-size:18.5px; margin:8px 0 4px; line-height:1.4; color:var(--ink); font-weight:800;}
+  .card .addr{font-size:14.5px; color:var(--gray); line-height:1.45;}
+  .card .desc{font-size:14.5px; color:#44536b; line-height:1.55; margin-top:6px;}
+  .card .warn{margin-top:10px; background:var(--warn-bg); color:var(--warn-fg); font-weight:700;
+    font-size:13.5px; padding:8px 12px; border-radius:10px; line-height:1.45;}
+  .card .btns{display:flex; gap:8px; margin-top:12px;}
+  .card .btns a{flex:1; text-align:center; text-decoration:none; font-weight:800; font-size:15.5px;
+    padding:12px 6px; border-radius:12px;}
+  .btn-call{background:linear-gradient(90deg,var(--pink),var(--purple)); color:#fff;}
+  .btn-map{background:#e3ebfa; color:var(--navy); border:1px solid #c9d8f5;}
+
+  footer{margin:28px 20px 0; text-align:center; color:var(--gray); font-size:13px; line-height:1.7;}
+  footer .ad{background:#ede9fe; border-radius:14px; padding:12px; color:#4c1d95; font-weight:700;}
+  footer .ad a{color:#6d28d9; font-weight:800; text-decoration:none;}
+  .hidden{display:none !important;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">지역명114 PREMIUM · 전부 무료</span>
+    <h1 id="app-title">미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!</h1>
+    <div class="dateline"><span id="date-label">12월 23일 수요일</span> · <b id="event-label">내일 12월 24일 목요일 행사</b></div>
+    <br><a class="sitepill" href="https://usanamgaju114.com">usanamgaju114.com</a>
+    <div class="total" id="total-line"></div>
+  </header>
+
+  <!-- 홈: 지역 선택 -->
+  <main id="view-home">
+    <div class="section-title">👇 본인 지역을 눌러주세요</div>
+    <div class="grid" id="region-grid"></div>
+  </main>
+
+  <!-- 지역 상세 -->
+  <main id="view-region" class="hidden">
+    <div class="backbar">
+      <button class="backbtn" id="back-btn">← 지역 목록</button>
+      <div>
+        <div class="rtitle" id="region-title"></div>
+        <div class="rbrand" id="region-brand"></div>
+      </div>
+    </div>
+    <div class="cards" id="region-cards"></div>
+  </main>
+
+  <footer>
+    <div class="ad">톡잇다 지역소식 — 내 동네 무료 나눔 · 행사 소식, 매일 여기서 확인하세요<br>
+      <a href="https://usanamgaju114.com">usanamgaju114.com</a></div>
+    <p>행사 시간·휴무는 기관 사정으로 바뀔 수 있어요.<br>출발 전에 전화로 한 번 확인하시면 확실합니다.</p>
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var meta = window.NANUM_META || {};
+  var data = window.NANUM_DATA || [];
+  if (meta.title) document.getElementById('app-title').textContent = meta.title;
+  if (meta.dateLabel) document.getElementById('date-label').textContent = meta.dateLabel;
+  if (meta.eventLabel) document.getElementById('event-label').textContent = meta.eventLabel;
+
+  var total = data.reduce(function(s,r){ return s + r.events.length; }, 0);
+  document.getElementById('total-line').textContent =
+    '미국 14개 지역 · 캐나다 3개 지역 — 총 ' + total + '곳 안내 중';
+
+  function esc(s){ return String(s||'').replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function telHref(phone){
+    var d = String(phone||'').replace(/\D/g,'');
+    if (!d) return '';
+    if (d.length === 10) d = '1' + d;
+    return 'tel:+' + d;
+  }
+  function venueOf(title){
+    var parts = String(title||'').split('·');
+    return parts[parts.length-1].trim();
+  }
+  function mapHref(ev){
+    var q = venueOf(ev.title) + ' ' + (ev.addr||'');
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+  }
+
+  var grid = document.getElementById('region-grid');
+  data.forEach(function(r, i){
+    var b = document.createElement('button');
+    b.className = 'region-btn' + (i === data.length-1 && data.length % 2 === 1 ? ' wide' : '');
+    b.innerHTML = '<div class="brand">' + esc(r.brand) + ' PREMIUM</div>' +
+      '<div class="rname">' + esc(r.name) + '</div>' +
+      '<div class="area">' + esc(r.area) + '</div>' +
+      '<span class="cnt">' + r.events.length + '곳</span>';
+    b.addEventListener('click', function(){ location.hash = '#/' + r.slug; });
+    grid.appendChild(b);
+  });
+
+  var home = document.getElementById('view-home');
+  var regionView = document.getElementById('view-region');
+  document.getElementById('back-btn').addEventListener('click', function(){
+    history.pushState(null,'',location.pathname + location.search);
+    showHome();
+  });
+
+  function showHome(){
+    regionView.classList.add('hidden');
+    home.classList.remove('hidden');
+    window.scrollTo(0,0);
+  }
+  function showRegion(r){
+    document.getElementById('region-title').textContent = r.name;
+    document.getElementById('region-brand').textContent = r.brand + ' PREMIUM · ' + r.events.length + '곳';
+    var box = document.getElementById('region-cards');
+    box.innerHTML = '';
+    r.events.forEach(function(ev){
+      var card = document.createElement('article');
+      card.className = 'card';
+      var html = '<div class="top"><div class="time">' + esc(ev.time) + '</div>' +
+        '<span class="badge">' + esc(ev.badge) + '</span></div>' +
+        '<h3>' + esc(ev.title) + '</h3>' +
+        '<div class="addr">📍 ' + esc(ev.addr) + '</div>';
+      if (ev.desc) html += '<div class="desc">' + esc(ev.desc) + '</div>';
+      if (ev.warn) html += '<div class="warn">⚠ ' + esc(ev.warn) + '</div>';
+      html += '<div class="btns">';
+      if (ev.phone) html += '<a class="btn-call" href="' + telHref(ev.phone) + '">📞 전화 걸기</a>';
+      html += '<a class="btn-map" href="' + mapHref(ev) + '" target="_blank" rel="noopener">🧭 길찾기</a></div>';
+      card.innerHTML = html;
+      box.appendChild(card);
+    });
+    home.classList.add('hidden');
+    regionView.classList.remove('hidden');
+    window.scrollTo(0,0);
+  }
+  function route(){
+    var m = location.hash.match(/^#\/(.+)$/);
+    if (m){
+      var r = data.filter(function(x){ return x.slug === m[1]; })[0];
+      if (r){ showRegion(r); return; }
+    }
+    showHome();
+  }
+  window.addEventListener('hashchange', route);
+  route();
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:'){
+    navigator.serviceWorker.register('sw.js').catch(function(){});
+  }
+})();
+</script>
+</body>
+</html>
