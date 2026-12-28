@@ -1,10 +1,10 @@
 // 무료나눔 행사 데이터 — 매일 갱신 시 이 파일의 NANUM_META 날짜와 NANUM_DATA만 교체하세요.
 window.NANUM_META = {
  "title": "미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!",
- "dateLabel": "12월 27일 일요일",
- "eventLabel": "내일 12월 28일 월요일 행사",
+ "dateLabel": "12월 28일 월요일",
+ "eventLabel": "내일 12월 29일 화요일 행사",
  "site": "usanamgaju114.com",
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 };
 window.NANUM_DATA = [
  {
@@ -36,7 +36,7 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "무료 아침식사 · St. Francis Center (Los Angeles)",
     "addr": "1835 S. Hope St, Los Angeles, CA 90015",
-    "desc": "월요일 아침식사 포장 제공 · 등록 불필요 · (213) 747-5347.",
+    "desc": "화요일 아침식사 포장 제공 · 화요일은 신규 팬트리 등록일 · 등록 불필요 · (213) 747-5347.",
     "warn": "",
     "phone": "(213) 747-5347"
    },
@@ -46,7 +46,7 @@ window.NANUM_DATA = [
     "title": "식료품 나눔 · SOVA Valley Food Pantry (Van Nuys)",
     "addr": "16439 Vanowen St, Van Nuys, CA 91406",
     "desc": "월–목 운영 팬트리 · 월 1회 이용 · 첫 방문 시 사진 ID · (818) 988-7682.",
-    "warn": "12/28 당일 달력은 확인 못 함 · 출발 전 전화 확인",
+    "warn": "12/29 당일 달력은 확인 못 함 · 출발 전 전화 확인",
     "phone": "(818) 988-7682"
    },
    {
@@ -55,17 +55,8 @@ window.NANUM_DATA = [
     "title": "식료품 나눔 · SOVA Pico Food Pantry (Los Angeles)",
     "addr": "8846 W. Pico Blvd, Los Angeles, CA 90035",
     "desc": "월–목 운영 팬트리 · 지역·소득 기준 있음 · (818) 988-7682.",
-    "warn": "12/28 당일 달력은 확인 못 함 · 출발 전 전화 확인",
+    "warn": "12/29 당일 달력은 확인 못 함 · 출발 전 전화 확인",
     "phone": "(818) 988-7682"
-   },
-   {
-    "time": "오전 10:30 – 낮 12:00",
-    "badge": "식료품 나눔",
-    "title": "식료품 나눔 · Serra's Pantry (San Juan Capistrano)",
-    "addr": "31611 El Camino Real, San Juan Capistrano, CA 92675",
-    "desc": "월·수·토 운영 (공식 확인) · 등록 대상 안내가 있어요 · (949) 234-1302.",
-    "warn": "등록 대상 여부 출발 전 전화 확인",
-    "phone": "(949) 234-1302"
    },
    {
     "time": "오전 9:00 – 11:00 (아침식사)",
@@ -73,7 +64,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · Someone Cares Soup Kitchen (Costa Mesa)",
     "addr": "720 W. 19th St, Costa Mesa, CA 92627",
     "desc": "주 7일 식사 제공 · 자격 심사 없이 누구나 · (949) 548-8861.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(949) 548-8861"
    },
    {
@@ -116,7 +107,7 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "무료 식사 · St. Anthony's Dining Room (샌프란시스코)",
     "addr": "121 Golden Gate Ave, San Francisco, CA 94102",
-    "desc": "주 7일 운영 다이닝룸(공식) · 월요일은 점심 중심 · (415) 241-2600.",
+    "desc": "주 7일 운영 다이닝룸(공식) · 화요일도 점심 중심 · (415) 241-2600.",
     "warn": "",
     "phone": "(415) 241-2600"
    },
@@ -145,7 +136,7 @@ window.NANUM_DATA = [
     "addr": "2270 Telegraph Ave, Oakland, CA 94607",
     "desc": "일–목 운영 무료 식사와 팬트리 물품 · 누구나 이용 가능.",
     "warn": "입구 주소·전화가 출처마다 달라 출발 전 (510) 867-3402로 확인",
-    "phone": "(510) 867-3402"
+    "phone": ""
    }
   ]
  },
@@ -188,7 +179,7 @@ window.NANUM_DATA = [
     "title": "식료품·의류 나눔 · Nourish Phoenix (Phoenix)",
     "addr": "501 S. 9th Ave, Phoenix, AZ 85007",
     "desc": "월–금 긴급 식료품 팬트리와 의류 나눔 · 예약 불필요, 신분증 지참 · (602) 254-7450.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(602) 254-7450"
    },
    {
@@ -196,7 +187,7 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "무료 저녁식사 · Andre House (Phoenix)",
     "addr": "213 S. 11th Ave, Phoenix, AZ 85007",
-    "desc": "토–목 저녁 무료 제공(공식) · 월요일 포함 · 서류 불필요 · (602) 255-0580.",
+    "desc": "토–목 저녁 무료 제공(공식) · 화요일 포함 · 서류 불필요 · (602) 255-0580.",
     "warn": "",
     "phone": "(602) 255-0580"
    },
@@ -210,11 +201,11 @@ window.NANUM_DATA = [
     "phone": "(480) 464-2370"
    },
    {
-    "time": "오후 7:00 – 8:30 (월요일 저녁)",
+    "time": "오후 7:00 – 8:30 (화요일 저녁 접수)",
     "badge": "식료품 나눔",
     "title": "식료품·의류 나눔 · Vineyard Food & Clothing Bank (Glendale)",
     "addr": "6250 W. Peoria Ave, Glendale, AZ 85302",
-    "desc": "월요일은 저녁 7시 운영 (공식) · 식료품 선착순 40가구 · 의류 35가구 · 사진 ID + 거주 증명 2종, 가구당 월 2회 · (623) 934-4000.",
+    "desc": "화요일은 저녁 7시 접수 운영 (공식) · 식료품 선착순 40가구 · 의류 35가구 · 사진 ID + 거주 증명 2종, 가구당 월 2회 · (623) 934-4000.",
     "warn": "",
     "phone": "(623) 934-4000"
    },
@@ -224,7 +215,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · Phoenix Rescue Mission (Phoenix)",
     "addr": "1801 S. 35th Ave, Phoenix, AZ 85009",
     "desc": "남녀·어린이·가족 대상 무료 식사 · (602) 233-3000.",
-    "warn": "월요일 식사 시각은 목록 기준 · 출발 전 전화 확인",
+    "warn": "화요일 식사 시각은 목록 기준 · 출발 전 전화 확인",
     "phone": "(602) 233-3000"
    }
   ]
@@ -250,7 +241,7 @@ window.NANUM_DATA = [
     "title": "식료품 나눔 · Now-Forward (Dallas)",
     "addr": "2875 Merrell Rd, Dallas, TX 75229",
     "desc": "월–목 일반 팬트리 운영 · (214) 358-8700.",
-    "warn": "12/28 연휴 일정이 확인되지 않음 · 출발 전 전화 확인",
+    "warn": "12/29 연휴 일정이 확인되지 않음 · 출발 전 전화 확인",
     "phone": "(214) 358-8700"
    },
    {
@@ -267,8 +258,8 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "무료 식사 · SoupMobile (Dallas)",
     "addr": "2423 S. Good Latimer Expy, Dallas, TX 75215",
-    "desc": "이동 급식과 커뮤니티 식사 · 공식 페이지에 월요일 정차·시각이 없어요 · (214) 655-6396.",
-    "warn": "월요일 일정은 출발 전 전화로 꼭 확인하세요",
+    "desc": "이동 급식과 커뮤니티 식사 · 공식 페이지에 화요일 정차·시각이 없어요 · (214) 655-6396.",
+    "warn": "화요일 일정은 출발 전 전화로 꼭 확인하세요",
     "phone": "(214) 655-6396"
    }
   ]
@@ -312,7 +303,7 @@ window.NANUM_DATA = [
     "title": "식료품 나눔 · Emergency Aid Coalition (Houston)",
     "addr": "5401 Fannin St, Houston, TX 77004",
     "desc": "월–금 식료품 배분 · 전화 예약 후 방문 · (713) 528-3663.",
-    "warn": "예약 시 12/28 운영을 함께 확인하세요",
+    "warn": "예약 시 12/29 운영을 함께 확인하세요",
     "phone": "(713) 528-3663"
    },
    {
@@ -321,7 +312,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · The Beacon Day Center (Houston)",
     "addr": "1212 Prairie St, Houston, TX 77002",
     "desc": "아침·점심, 샤워·세탁 선착순 제공 · 입구는 Caroline St 쪽 · (713) 220-9737.",
-    "warn": "월요일 운영 여부가 출처마다 달라 출발 전 전화 확인 필수",
+    "warn": "화요일 운영 여부가 출처마다 달라 출발 전 전화 확인 필수",
     "phone": "(713) 220-9737"
    }
   ]
@@ -332,15 +323,6 @@ window.NANUM_DATA = [
   "brand": "시카고114",
   "area": "시카고",
   "events": [
-   {
-    "time": "오전 11:00 – 오후 3:00 (월요일 마켓)",
-    "badge": "식료품 나눔",
-    "title": "무료 장보기 · Nourishing Hope Sheridan Market (Chicago)",
-    "addr": "3945 N Sheridan Rd, Chicago, IL 60613",
-    "desc": "월·수·금·토 오전 11시–오후 3시 마켓 운영 · 정원 도달 시 조기 마감 · (773) 525-1777.",
-    "warn": "연휴 주간 운영을 출발 전 전화로 확인하세요",
-    "phone": "(773) 525-1777"
-   },
    {
     "time": "아침·점심·저녁 · 시간 전화 확인",
     "badge": "무료 식사",
@@ -461,7 +443,7 @@ window.NANUM_DATA = [
     "title": "무료 아침식사 · Haley House Soup Kitchen (Boston)",
     "addr": "23 Dartmouth St, Boston, MA 02116",
     "desc": "월–금 직접 조리한 따뜻한 아침식사 · 누구나 환영 · (617) 236-8132.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(617) 236-8132"
    },
    {
@@ -505,7 +487,7 @@ window.NANUM_DATA = [
     "title": "무료 점심 · Broad Street Love (Philadelphia)",
     "addr": "315 S. Broad St, Philadelphia, PA 19107",
     "desc": "월–금 셰프가 만든 점심 착석 제공 · 신분증·서류 확인 없이 누구나 환영 · (215) 735-4847.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(215) 735-4847"
    },
    {
@@ -514,7 +496,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · St. Francis Inn (Philadelphia)",
     "addr": "2441 Kensington Ave, Philadelphia, PA 19125",
     "desc": "연중무휴 레스토랑식 무료 급식 · 월–목 저녁은 착석 식사 · 누구나 · (215) 423-5845.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(215) 423-5845"
    }
   ]
@@ -553,13 +535,22 @@ window.NANUM_DATA = [
     "phone": "(202) 328-6608"
    },
    {
-    "time": "월요일 오전 · 시간 전화 확인",
+    "time": "오전 9:00 – 오후 1:00 · 저녁 6:00 – 7:00",
     "badge": "식료품 나눔",
     "title": "식료품 나눔 · AFAC 본부 (Arlington)",
     "addr": "2708 S. Nelson St, Arlington, VA 22206",
-    "desc": "알링턴 주민 대상 식료품 배분 · (703) 845-8486.",
-    "warn": "월요일 정확한 배분 시간이 공식 확인되지 않음 · 전화 확인",
+    "desc": "화요일 오전+저녁 식료품 배분 (공식 확인) · 알링턴 주민 대상 · (703) 845-8486.",
+    "warn": "알링턴 주민 · 기관 추천서 필요",
     "phone": "(703) 845-8486"
+   },
+   {
+    "time": "오후 4:00 – 7:00",
+    "badge": "식료품 나눔",
+    "title": "식료품 나눔 · LCAC 팬트리 (Lorton)",
+    "addr": "9520 Richmond Hwy, Lorton, VA 22079",
+    "desc": "화요일 저녁 등록 고객 식료품 배분 · 우편번호 22060·22079 거주자, 주 1회 · (703) 339-5161.",
+    "warn": "사전 등록 필요 · 전화 확인",
+    "phone": "(703) 339-5161"
    },
    {
     "time": "오전 11:00 – 오후 6:00",
@@ -567,7 +558,7 @@ window.NANUM_DATA = [
     "title": "식료품 나눔 · ALIVE! Food Hub (Alexandria)",
     "addr": "510-F S. Van Dorn St, Alexandria, VA 22304",
     "desc": "푸드허브 배분 · 오후 2:00–2:30 휴식 · 알렉산드리아 주민, 월 1회 · (703) 837-9300.",
-    "warn": "월요일 운영·시간을 출발 전 전화로 확인하세요",
+    "warn": "화요일 운영·시간을 출발 전 전화로 확인하세요",
     "phone": "(703) 837-9300"
    },
    {
@@ -575,7 +566,7 @@ window.NANUM_DATA = [
     "badge": "식료품 나눔",
     "title": "무료 식료품 마켓 · WFCM (Chantilly)",
     "addr": "4511 Daly Dr, Chantilly, VA 20151",
-    "desc": "예약제로만 운영되는 프리 푸드마켓 · 월요일 정확한 시간은 공식 미표기 · 예약 (703) 988-9656.",
+    "desc": "예약제로만 운영되는 프리 푸드마켓 · 화요일 정확한 시간은 공식 미표기 · 예약 (703) 988-9656.",
     "warn": "",
     "phone": "(703) 988-9656"
    },
@@ -584,7 +575,7 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "저녁 급식 · FACETS Hot Meals (Fairfax)",
     "addr": "Fairfax, VA (정차지는 전화로 확인)",
-    "desc": "연 365일 매일 저녁 급식 (공식) · 월요일 정차지·시각은 공식 미표기 · (703) 352-5090.",
+    "desc": "연 365일 매일 저녁 급식 (공식) · 화요일 정차지·시각은 공식 미표기 · (703) 352-5090.",
     "warn": "정차지·시간은 출발 전 전화로 꼭 확인하세요",
     "phone": "(703) 352-5090"
    }
@@ -597,66 +588,75 @@ window.NANUM_DATA = [
   "area": "애틀랜타 · 조지아",
   "events": [
    {
-    "time": "예약제 · 시간은 예약 문자로 확인",
+    "time": "오전 9:00 – 낮 12:00 · 오후 1:30 – 4:00 (예약제)",
     "badge": "식료품 나눔",
     "title": "식료품 센터 · ACFB Community Food Center (Atlanta)",
     "addr": "3500 Martin Luther King Jr Dr SW, Atlanta, GA 30331",
     "desc": "직접 고르는 선택형 식료품 · 월 2회까지 · 예약 필수 — 문자 FOOD를 (404) 474-0578로 보내 예약.",
-    "warn": "월요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
+    "warn": "화요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
     "phone": "(404) 474-0578"
    },
    {
-    "time": "예약제 · 시간은 예약 문자로 확인",
+    "time": "오전 9:00 – 낮 12:00 · 오후 1:30 – 4:00 (예약제)",
     "badge": "식료품 나눔",
     "title": "식료품 센터 · ACFB Community Food Center (Stone Mountain)",
     "addr": "1979 Parker Ct, Stone Mountain, GA 30087",
     "desc": "선택형 식료품 배분 · 예약 필수 — 문자 FOOD를 (678) 884-4564로 보내 예약.",
-    "warn": "월요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
+    "warn": "화요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
     "phone": "(678) 884-4564"
    },
    {
-    "time": "예약제 · 시간은 예약 문자로 확인",
+    "time": "오전 9:00 – 낮 12:00 · 오후 1:30 – 4:00 (예약제)",
     "badge": "식료품 나눔",
     "title": "식료품 센터 · ACFB Community Food Center (Marietta)",
     "addr": "1605 Austell Rd, Marietta, GA 30008",
     "desc": "직접 고르는 선택형 식료품 · 예약 필수 — 문자 FOOD를 (404) 334-5653으로 보내 예약.",
-    "warn": "월요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
+    "warn": "화요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
     "phone": "(404) 334-5653"
    },
    {
-    "time": "예약제 · 시간은 예약 문자로 확인",
+    "time": "오전 9:00 – 낮 12:00 · 오후 1:30 – 4:00 (예약제)",
     "badge": "식료품 나눔",
     "title": "식료품 센터 · ACFB Community Food Center (Jonesboro)",
     "addr": "6805 Tara Blvd, Jonesboro, GA 30236",
     "desc": "식료품 배분 · 예약 필수 — 문자 FOOD를 (404) 994-3482로 보내 예약.",
-    "warn": "월요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
+    "warn": "화요일 시간은 예약 과정에서 확인 · 예약이 곧 운영 확인",
     "phone": "(404) 994-3482"
    },
    {
-    "time": "오후 3:00 – 7:00",
-    "badge": "식료품 나눔",
-    "title": "식료품 나눔 · Southeast Gwinnett Cooperative (Lawrenceville)",
-    "addr": "55 Grayson Hwy, Lawrenceville, GA 30046",
-    "desc": "월요일 오후 식료품 배분 · (770) 271-9795.",
-    "warn": "주소·연휴 운영을 출발 전 전화로 확인하세요",
-    "phone": "(770) 271-9795"
-   },
-   {
-    "time": "오전 10:00 – 오후 2:00",
+    "time": "오후 4:00 – 7:00 (화요일 드라이브스루)",
     "badge": "식료품 나눔",
     "title": "식료품 나눔 · Neighborhood Cooperative Ministries (Norcross)",
     "addr": "500 Pinnacle Court, Suite 510, Norcross, GA 30071",
-    "desc": "월·수·금 운영 · 휴무는 12/24·25만이라 12/28 정상 일정 · Norcross·Peachtree Corners·귀넷 일부 거주자 · (770) 263-0013.",
+    "desc": "화요일은 드라이브스루 배분 (공식 확인) · Norcross·Peachtree Corners·귀넷 일부 거주자 · (770) 263-0013.",
     "warn": "",
     "phone": "(770) 263-0013"
    },
    {
-    "time": "월요일 배분 · 시간 전화 확인",
+    "time": "오전 10:15 – 오후 2:00 (예약제)",
+    "badge": "식료품 나눔",
+    "title": "식료품 나눔 · StreetWise Georgia (Lawrenceville)",
+    "addr": "1770 Cedars Rd, Lawrenceville, GA 30045",
+    "desc": "화요일 예약제 식료품 배분 · 모든 서비스 예약 필수 · 예약 (678) 985-9915.",
+    "warn": "예약 필수 · 연말 주간 운영은 예약 시 확인",
+    "phone": "(678) 985-9915"
+   },
+   {
+    "time": "오후 1:00 – 3:30",
+    "badge": "식료품 나눔",
+    "title": "식료품 나눔 · Toco Hills Community Alliance (Atlanta)",
+    "addr": "1790 Lavista Rd NE, Atlanta, GA 30329",
+    "desc": "화·수·목 오후 식료품 배분 · 예약 불필요, 주 1회 · (404) 325-0677.",
+    "warn": "연말 주간 운영을 출발 전 전화로 확인하세요",
+    "phone": "(404) 325-0677"
+   },
+   {
+    "time": "화요일 배분 · 시간 전화 확인",
     "badge": "식료품 나눔",
     "title": "식료품 나눔 · Salvation Army of Gwinnett (Lawrenceville)",
     "addr": "3455 Sugarloaf Pkwy, Lawrenceville, GA 30044",
     "desc": "월·화·목 식료품 배분 · 귀넷카운티 주민 · 월 1회 · (770) 724-1677.",
-    "warn": "월요일 세부 시간은 출발 전 전화 확인",
+    "warn": "화요일 세부 시간은 출발 전 전화 확인",
     "phone": "(770) 724-1677"
    }
   ]
@@ -673,7 +673,7 @@ window.NANUM_DATA = [
     "title": "무료 아침식사 · Trinity Cafe Nebraska (Tampa)",
     "addr": "2801 N. Nebraska Ave, Tampa, FL 33602",
     "desc": "연중 365일 레스토랑식 무료 식사(공식) · 예약 없이 방문, 포장 가능 · (813) 254-1190.",
-    "warn": "월요일은 점심 시간대일 수 있어 출발 전 전화 확인",
+    "warn": "화요일 시간대는 출발 전 전화 확인",
     "phone": "(813) 254-1190"
    },
    {
@@ -682,7 +682,7 @@ window.NANUM_DATA = [
     "title": "식료품 마켓 · Metropolitan Ministries Metro Market (Tampa)",
     "addr": "2301 N. Tampa St, Tampa, FL 33602",
     "desc": "월–금 식료품 마켓 · 가구당 월 1회 · 신선식품·육류·빵·통조림 · 사진 신분증·거주 증명 지참 · (813) 209-1200.",
-    "warn": "월요일 마감 시간은 출발 전 전화 확인",
+    "warn": "화요일 마감 시간은 출발 전 전화 확인",
     "phone": "(813) 209-1200"
    },
    {
@@ -690,7 +690,7 @@ window.NANUM_DATA = [
     "badge": "무료 식사",
     "title": "무료 식사 · Missionaries of Charity (Miami)",
     "addr": "724 NW 17th St, Miami, FL 33136",
-    "desc": "목요일 제외 매일 오전 식사 제공 · 월요일 포함 · (305) 545-5699.",
+    "desc": "목요일 제외 매일 오전 식사 제공 · 화요일 포함 · (305) 545-5699.",
     "warn": "연휴 주간 운영을 출발 전 전화로 확인하세요",
     "phone": "(305) 545-5699"
    },
@@ -761,17 +761,8 @@ window.NANUM_DATA = [
     "title": "무료 아침·점심 · The Scott Mission (Toronto)",
     "addr": "502 Spadina Ave, Toronto, ON M5S 2H1",
     "desc": "월–토 아침·점심 무료 식사 (공식 안내) · 현장 식사 또는 포장 · (416) 923-3916.",
-    "warn": "12/28 박싱데이 대체휴일 시간표 가능 · 전화 확인",
+    "warn": "연말 주간 시간표 가능 · 전화 확인",
     "phone": "(416) 923-3916"
-   },
-   {
-    "time": "월요일 푸드뱅크 운영일",
-    "badge": "식료품 나눔",
-    "title": "식료품 나눔 · The Stop Community Food Centre (Toronto)",
-    "addr": "1884 Davenport Rd, Toronto, ON",
-    "desc": "푸드뱅크는 월·금만 운영 · 드롭인 식사는 요일별 상이 · (416) 652-7867.",
-    "warn": "월요일 푸드뱅크 시간은 출발 전 전화 확인",
-    "phone": "(416) 652-7867"
    },
    {
     "time": "겨울 연장 운영 · 식사 시간 전화 확인",
@@ -779,7 +770,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · PARC 드롭인센터 (Toronto Parkdale)",
     "addr": "1499 Queen St W, Toronto, ON M6R 1A3",
     "desc": "겨울 연장 운영(12/7–4/15) · 등록·증빙 불필요 · (416) 537-2262.",
-    "warn": "월요일 식사 시각은 출발 전 전화 확인",
+    "warn": "화요일 식사 시각은 출발 전 전화 확인",
     "phone": "(416) 537-2262"
    }
   ]
@@ -805,7 +796,7 @@ window.NANUM_DATA = [
     "title": "무료 점심 · The Door Is Open (Vancouver)",
     "addr": "255 Dunlevy Ave, Vancouver, BC V6A 1L4",
     "desc": "다운타운 이스트사이드 드롭인 점심 · 다과·의류·상담도 · (604) 669-0498.",
-    "warn": "월요일 점심 시작 시간이 출처마다 달라 출발 전 전화 확인 필수",
+    "warn": "화요일 점심 시작 시간이 출처마다 달라 출발 전 전화 확인 필수",
     "phone": "(604) 669-0498"
    }
   ]
@@ -840,7 +831,7 @@ window.NANUM_DATA = [
     "title": "무료 식사 · Hope Mission Bruce Reith Centre (Edmonton)",
     "addr": "9908 106 Ave NW, Edmonton, AB T5H 0N6",
     "desc": "쉼터 투숙과 무관하게 누구나 · 어르신 우선 입장 시간 있음 · (780) 422-2018.",
-    "warn": "월요일 식사 시각은 출발 전 전화 확인",
+    "warn": "화요일 식사 시각은 출발 전 전화 확인",
     "phone": "(780) 422-2018"
    },
    {
