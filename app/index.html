@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0a142e">
 <meta property="og:type" content="website">
 <meta property="og:title" content="미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!">
-<meta property="og:description" content="내일 열리는 무료 나눔·건강 행사 — 17개 지역, 전부 무료">
+<meta property="og:description" content="내일 열리는 무료 나눔·건강 행사 — 18개 지역, 전부 무료">
 <meta property="og:image" content="https://worditda.github.io/nanum114/app/og.jpg">
 <meta property="og:url" content="https://worditda.github.io/nanum114/app/">
 <link rel="manifest" href="manifest.webmanifest">
@@ -103,6 +103,7 @@
     line-height:1.4; position:relative; z-index:1;}
   .menu-tile.wide{grid-column:1 / -1;}
   .tile-music{background:linear-gradient(140deg,#3b0f2a,#7c1d52 55%,#e9498a);}
+  .tile-yt{background:linear-gradient(140deg,#2b0603,#8f1307 55%,#e62117);}
   .tile-karaoke{background:linear-gradient(140deg,#1c1040,#4c1d95 55%,#8b5cf6);}
   .tile-food{background:linear-gradient(140deg,#0b2a1c,#14663c 55%,#22a35a);}
   .tile-home{background:linear-gradient(140deg,#231a02,#8a6d1c 45%,#c9a227);}
@@ -195,15 +196,26 @@
     <div class="grid" id="region-grid"></div>
 
     <div class="section-title">✦ 프리미엄 메뉴</div>
-    <p class="section-sub">노래·노래방·식당 찾기·한국 아파트 분양까지 한곳에</p>
+    <p class="section-sub">내 유튜브 채널·노래·노래방·식당 찾기·한국 아파트 분양까지 한곳에</p>
     <div class="menu-grid">
       <a class="menu-tile tile-music" href="#sec-music"><span class="ic">🎵</span><span class="t">유튜브 노래</span><span class="d">인기 가요·7080·트로트·찬양</span></a>
+      <a class="menu-tile tile-yt" href="#sec-mychannels"><span class="ic">📺</span><span class="t">내 유튜브 채널</span><span class="d">Golden Experts Music 채널 14개 + 인스타그램</span></a>
       <a class="menu-tile tile-karaoke" href="#sec-karaoke"><span class="ic">🎤</span><span class="t">노래방</span><span class="d">유튜브 반주로 집에서 노래방</span></a>
       <a class="menu-tile tile-food" href="#sec-food"><span class="ic">🍽️</span><span class="t">미전국 식당 찾기</span><span class="d">내 근처 한식당·한국 마트·한인 교회</span></a>
       <a class="menu-tile tile-home" href="#sec-flyer"><span class="ic">🏠</span><span class="t">한국 아파트 분양</span><span class="d">A JAMAIS KHOMEUSA 전단 보기</span></a>
     </div>
 
     <div class="section-title" id="sec-music">🎵 유튜브 노래</div>
+    <div class="link-list">
+      <div style="font-weight:900; font-size:15.5px; margin:16px 2px 10px; color:var(--gray);">🔍 유튜브에서 노래 찾기</div>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%95%9C%EA%B5%AD%20%EC%9D%B8%EA%B8%B0%20%EA%B0%80%EC%9A%94" target="_blank" rel="noopener"><span class="ic">🎵</span><span>한국 인기 가요<span class="sub">요즘 인기 있는 가요 모음</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=7080%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">📻</span><span>7080 추억의 노래<span class="sub">그 시절 그 노래</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%A9%94%EB%93%A4%EB%A6%AC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>트로트 메들리<span class="sub">신나는 트로트 연속 듣기</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%AA%A8%EC%9D%8C" target="_blank" rel="noopener"><span class="ic">🙏</span><span>찬양 모음<span class="sub">은혜로운 찬양 연속 듣기</span></span><span class="arrow">›</span></a>
+    </div>
+
+    <div class="section-title" id="sec-mychannels">📺 내 유튜브 채널</div>
+    <p class="section-sub">Golden Experts Music — 제가 운영하는 유튜브 채널들이에요</p>
     <div class="link-list">
       <div style="font-weight:900; font-size:15.5px; margin:2px 2px 10px; color:var(--gold-dark);">⭐ 내 채널 — Golden Experts Music</div>
       <a class="link-btn" href="https://www.youtube.com/@maumswineunpiano" target="_blank" rel="noopener"><span class="ic">🎷</span><span>뉴욕 라운지<span class="sub">뉴욕 재즈 24시간 라이브 · 힐링 피아노</span></span><span class="arrow">›</span></a>
@@ -221,11 +233,6 @@
       <a class="link-btn" href="https://www.youtube.com/@SleepHealingJourney" target="_blank" rel="noopener"><span class="ic">🌙</span><span>Sleep Healing Journey<span class="sub">잠들기 전 수면 힐링 음악</span></span><span class="arrow">›</span></a>
       <a class="link-btn" href="https://www.youtube.com/@IdolKJazz" target="_blank" rel="noopener"><span class="ic">🎶</span><span>Idol K Jazz<span class="sub">아이돌 보컬과 재즈 밴드의 만남</span></span><span class="arrow">›</span></a>
       <a class="link-btn" href="https://www.instagram.com/goldenexperts.music/" target="_blank" rel="noopener"><span class="ic">📸</span><span>인스타그램 — Golden Experts Music<span class="sub">인스타그램에서도 만나요</span></span><span class="arrow">›</span></a>
-      <div style="font-weight:900; font-size:15.5px; margin:16px 2px 10px; color:var(--gray);">🔍 유튜브에서 노래 찾기</div>
-      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%95%9C%EA%B5%AD%20%EC%9D%B8%EA%B8%B0%20%EA%B0%80%EC%9A%94" target="_blank" rel="noopener"><span class="ic">🎵</span><span>한국 인기 가요<span class="sub">요즘 인기 있는 가요 모음</span></span><span class="arrow">›</span></a>
-      <a class="link-btn" href="https://www.youtube.com/results?search_query=7080%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">📻</span><span>7080 추억의 노래<span class="sub">그 시절 그 노래</span></span><span class="arrow">›</span></a>
-      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%A9%94%EB%93%A4%EB%A6%AC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>트로트 메들리<span class="sub">신나는 트로트 연속 듣기</span></span><span class="arrow">›</span></a>
-      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%AA%A8%EC%9D%8C" target="_blank" rel="noopener"><span class="ic">🙏</span><span>찬양 모음<span class="sub">은혜로운 찬양 연속 듣기</span></span><span class="arrow">›</span></a>
     </div>
 
     <div class="section-title" id="sec-karaoke">🎤 노래방 (유튜브 반주)</div>

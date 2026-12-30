@@ -8,10 +8,10 @@ window.NANUM_META = {
 };
 window.NANUM_DATA = [
  {
-  "slug": "laoc",
-  "name": "남가주 LA · 오렌지카운티",
+  "slug": "la",
+  "name": "남가주 LA",
   "brand": "남가주114",
-  "area": "LA 한인타운 · 오렌지카운티",
+  "area": "LA 한인타운 · 다운타운 · 밸리",
   "events": [
    {
     "time": "아침 7:00 – 9:00 · 팬트리 9:00 – 12:30",
@@ -32,15 +32,6 @@ window.NANUM_DATA = [
     "phone": "(213) 419-5435"
    },
    {
-    "time": "오전 8:00 – 10:30",
-    "badge": "식료품 나눔",
-    "title": "무료 식료품 · Laguna Food Pantry (Laguna Beach)",
-    "addr": "20652 Laguna Canyon Rd, Laguna Beach, CA 92684",
-    "desc": "월–금 팬트리 · Serra's Pantry 목요일 휴무 대체 · 예약·증명 불필요, 누구나 · (949) 497-7121.",
-    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
-    "phone": "(949) 497-7121"
-   },
-   {
     "time": "오전 9:30 – 오후 2:00",
     "badge": "식료품 나눔",
     "title": "무료 식료품 · West Valley Food Pantry (Woodland Hills)",
@@ -57,33 +48,6 @@ window.NANUM_DATA = [
     "desc": "월–목 운영 (목요일 포함) · 월 1회 식료품 · (818) 988-7682.",
     "warn": "지역·소득 기준 · 12/31 휴무·단축 가능 · 전화 확인 필수",
     "phone": "(818) 988-7682"
-   },
-   {
-    "time": "오전 10:00 – 오후 2:00",
-    "badge": "식료품 나눔",
-    "title": "무료 식료품 · Family Assistance Ministries (San Clemente)",
-    "addr": "1000 Calle Cordillera, San Clemente, CA 92673",
-    "desc": "목요일 주간 배분 · TEFAP 목록(2026-12-09) 월–목 10:00–2:00 확인 · (949) 492-8477.",
-    "warn": "예약 필요 · 12/31 휴무·단축 가능 · 전화 확인 필수",
-    "phone": "(949) 492-8477"
-   },
-   {
-    "time": "오전 8:00 – 오후 4:30",
-    "badge": "식료품 나눔",
-    "title": "무료 식료품 · Share Ourselves (Costa Mesa)",
-    "addr": "1550 Superior Ave, Costa Mesa, CA 92627",
-    "desc": "월–금 식료품 팬트리 8:00–4:30 · (949) 270-2100.",
-    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
-    "phone": "(949) 270-2100"
-   },
-   {
-    "time": "낮 12:00 – 오후 3:00",
-    "badge": "무료 식사",
-    "title": "무료 점심 · Someone Cares Soup Kitchen (Costa Mesa)",
-    "addr": "720 W. 19th St, Costa Mesa, CA 92627",
-    "desc": "월–금 점심 12:00–3:00 · 누구나, 자격 심사 없음 · (949) 548-8861.",
-    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
-    "phone": "(949) 548-8861"
    },
    {
     "time": "아침 6:30 · 점심 12:30 · 저녁 4:30",
@@ -120,6 +84,50 @@ window.NANUM_DATA = [
     "desc": "월–금 저녁식사 · 신청·서류 없이 누구나 · Salvation Army Hollywood 캠퍼스 · (323) 462-2032.",
     "warn": "시간 표기 6:00–7:30도 있음 · 12/31 휴무·단축 가능 · 전화 확인 필수",
     "phone": "(323) 462-2032"
+   }
+  ]
+ },
+ {
+  "slug": "oc",
+  "name": "오렌지카운티",
+  "brand": "오렌지카운티114",
+  "area": "코스타메사 · 라구나비치 · 산클레멘테",
+  "events": [
+   {
+    "time": "오전 8:00 – 10:30",
+    "badge": "식료품 나눔",
+    "title": "무료 식료품 · Laguna Food Pantry (Laguna Beach)",
+    "addr": "20652 Laguna Canyon Rd, Laguna Beach, CA 92684",
+    "desc": "월–금 팬트리 · Serra's Pantry 목요일 휴무 대체 · 예약·증명 불필요, 누구나 · (949) 497-7121.",
+    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
+    "phone": "(949) 497-7121"
+   },
+   {
+    "time": "오전 10:00 – 오후 2:00",
+    "badge": "식료품 나눔",
+    "title": "무료 식료품 · Family Assistance Ministries (San Clemente)",
+    "addr": "1000 Calle Cordillera, San Clemente, CA 92673",
+    "desc": "목요일 주간 배분 · TEFAP 목록(2026-12-09) 월–목 10:00–2:00 확인 · (949) 492-8477.",
+    "warn": "예약 필요 · 12/31 휴무·단축 가능 · 전화 확인 필수",
+    "phone": "(949) 492-8477"
+   },
+   {
+    "time": "오전 8:00 – 오후 4:30",
+    "badge": "식료품 나눔",
+    "title": "무료 식료품 · Share Ourselves (Costa Mesa)",
+    "addr": "1550 Superior Ave, Costa Mesa, CA 92627",
+    "desc": "월–금 식료품 팬트리 8:00–4:30 · (949) 270-2100.",
+    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
+    "phone": "(949) 270-2100"
+   },
+   {
+    "time": "낮 12:00 – 오후 3:00",
+    "badge": "무료 식사",
+    "title": "무료 점심 · Someone Cares Soup Kitchen (Costa Mesa)",
+    "addr": "720 W. 19th St, Costa Mesa, CA 92627",
+    "desc": "월–금 점심 12:00–3:00 · 누구나, 자격 심사 없음 · (949) 548-8861.",
+    "warn": "12/31 휴무·단축 가능 · 전화 확인 필수",
+    "phone": "(949) 548-8861"
    }
   ]
  },
@@ -628,7 +636,7 @@ window.NANUM_DATA = [
  },
  {
   "slug": "georgia",
-  "name": "조지아 애틀랜타",
+  "name": "애틀랜타 · 조지아",
   "brand": "조지아114",
   "area": "애틀랜타 · 조지아",
   "events": [
