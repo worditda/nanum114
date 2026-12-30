@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !! · usanamgaju114.com</title>
 <meta name="description" content="미국 14개 지역 + 캐나다 3개 지역의 내일 무료 식료품 나눔·무료 식사·건강 행사 안내. 전화 걸기와 길찾기가 바로 됩니다.">
-<meta name="theme-color" content="#101c40">
+<meta name="theme-color" content="#0a142e">
 <meta property="og:type" content="website">
 <meta property="og:title" content="미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!">
 <meta property="og:description" content="내일 열리는 무료 나눔·건강 행사 — 17개 지역, 전부 무료">
@@ -18,89 +18,162 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="무료나눔114">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{
-    --navy:#172a4a; --navy2:#101c40; --ink:#1e2d46; --gray:#58667a;
-    --bg:#eef2f8; --pink:#e9498a; --purple:#8b5cf6; --blue:#3b82f6;
+    --navy:#172a4a; --navy2:#0a142e; --ink:#1e2d46; --gray:#58667a;
+    --bg:#edf1f7; --pink:#e9498a; --purple:#8b5cf6; --blue:#3b82f6;
+    --gold:#c9a227; --gold2:#f0d47a; --gold-dark:#9a7b14;
     --warn-bg:#fde8f1; --warn-fg:#be185d;
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
   html{scroll-behavior:smooth;}
   body{margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;}
-  .wrap{max-width:640px; margin:0 auto; padding-bottom:40px;}
+    font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;}
+  .wrap{max-width:640px; margin:0 auto; padding-bottom:44px;}
 
   header{
-    background:linear-gradient(160deg,#0d1834 0%, #172a4a 55%, #27356b 100%);
-    color:#fff; padding:26px 20px 22px; position:relative; overflow:hidden;
+    background:
+      radial-gradient(120% 90% at 85% -10%, rgba(201,162,39,.28) 0%, rgba(201,162,39,0) 55%),
+      linear-gradient(155deg,#060d22 0%, #101f42 48%, #1d3263 78%, #27356b 100%);
+    color:#fff; padding:30px 20px 26px; position:relative; overflow:hidden;
+    box-shadow:0 10px 30px rgba(10,20,46,.35);
   }
-  header::after{content:""; position:absolute; left:0; right:0; bottom:0; height:6px;
-    background:linear-gradient(90deg,var(--pink),var(--purple));}
-  .kicker{display:inline-block; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25);
-    padding:5px 12px; border-radius:999px; font-size:12.5px; font-weight:700; letter-spacing:.02em;}
-  h1{font-size:25px; line-height:1.32; margin:14px 0 8px; font-weight:800;}
+  header::before{content:""; position:absolute; inset:0;
+    background:radial-gradient(60% 40% at 8% 108%, rgba(139,92,246,.25) 0%, rgba(139,92,246,0) 60%);}
+  header::after{content:""; position:absolute; left:0; right:0; bottom:0; height:5px;
+    background:linear-gradient(90deg,var(--gold-dark),var(--gold2),var(--gold),var(--pink),var(--purple));}
+  header > *{position:relative; z-index:1;}
+  .kicker{display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,.10);
+    border:1px solid rgba(240,212,122,.55); color:#ffe9a8;
+    padding:6px 13px; border-radius:999px; font-size:12.5px; font-weight:800; letter-spacing:.06em;}
+  h1{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
+    font-size:30px; line-height:1.3; margin:16px 0 10px; letter-spacing:.01em;
+    text-shadow:0 2px 14px rgba(0,0,0,.35);}
+  h1 .gold{color:var(--gold2);}
   .dateline{font-size:16.5px; font-weight:700; color:#cfe0ff;}
   .dateline b{color:#fff;}
-  .sitepill{display:inline-block; margin-top:12px; background:linear-gradient(90deg,var(--pink),var(--purple));
-    color:#fff; font-weight:800; font-size:15px; padding:7px 16px; border-radius:999px; text-decoration:none;}
-  .total{margin-top:10px; font-size:13.5px; color:#aebfe2;}
+  .sitepill{display:inline-block; margin-top:14px;
+    background:linear-gradient(135deg,#e9c95c,#c9a227 55%,#a37f14);
+    color:#231a02; font-weight:900; font-size:15.5px; padding:9px 18px; border-radius:999px;
+    text-decoration:none; box-shadow:0 6px 16px rgba(201,162,39,.45), inset 0 1px 0 rgba(255,255,255,.5);}
+  .total{margin-top:12px; font-size:13.5px; color:#aebfe2; font-weight:600;}
 
-  .section-title{font-size:17px; font-weight:800; margin:22px 20px 10px; color:var(--navy);}
-  .grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:0 16px;}
+  .section-title{
+    font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
+    font-size:20px; margin:28px 20px 12px; color:var(--navy); letter-spacing:.01em;
+    display:flex; align-items:center; gap:9px;
+  }
+  .section-title::after{content:""; flex:1; height:3px; border-radius:99px;
+    background:linear-gradient(90deg,var(--gold),rgba(201,162,39,0));}
+  .section-sub{margin:-6px 20px 12px; font-size:13px; color:var(--gray); font-weight:600;}
+
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:11px; padding:0 16px;}
   .region-btn{
-    display:block; text-align:left; background:#fff; border:1px solid #dde5f0; border-radius:16px;
-    padding:14px 14px 12px; cursor:pointer; box-shadow:0 2px 8px rgba(23,42,74,.06);
+    display:block; text-align:left; background:linear-gradient(180deg,#ffffff,#f7f9fd);
+    border:1px solid #dde5f0; border-radius:18px;
+    padding:15px 14px 13px; cursor:pointer; box-shadow:0 4px 14px rgba(23,42,74,.08);
     font-family:inherit; width:100%;
   }
-  .region-btn:active{transform:scale(.98);}
-  .region-btn .brand{font-size:12px; font-weight:800; color:var(--purple); letter-spacing:.01em;}
-  .region-btn .rname{font-size:17.5px; font-weight:800; color:var(--navy); margin-top:2px; line-height:1.3;}
-  .region-btn .area{font-size:12.5px; color:var(--gray); margin-top:3px; line-height:1.35;}
-  .region-btn .cnt{display:inline-block; margin-top:8px; font-size:12px; font-weight:700; color:#fff;
-    background:linear-gradient(90deg,var(--pink),var(--purple)); padding:3px 10px; border-radius:999px;}
+  .region-btn:active{transform:scale(.97);}
+  .region-btn .brand{font-size:11.5px; font-weight:900; color:var(--gold-dark); letter-spacing:.05em;}
+  .region-btn .rname{font-size:18px; font-weight:900; color:var(--navy); margin-top:2px; line-height:1.3;}
+  .region-btn .area{font-size:12.5px; color:var(--gray); margin-top:3px; line-height:1.35; font-weight:600;}
+  .region-btn .cnt{display:inline-block; margin-top:9px; font-size:12px; font-weight:800; color:#fff;
+    background:linear-gradient(90deg,var(--pink),var(--purple)); padding:4px 11px; border-radius:999px;
+    box-shadow:0 3px 8px rgba(139,92,246,.35);}
   .region-btn.wide{grid-column:1 / -1;}
 
-  .backbar{position:sticky; top:0; z-index:5; background:rgba(238,242,248,.95); backdrop-filter:blur(6px);
-    padding:12px 16px 8px; display:flex; align-items:center; gap:10px;}
-  .backbtn{border:none; background:var(--navy); color:#fff; font-size:15px; font-weight:700;
-    padding:9px 16px; border-radius:999px; cursor:pointer; font-family:inherit;}
-  .backbar .rtitle{font-size:17px; font-weight:800; color:var(--navy);}
-  .backbar .rbrand{font-size:12px; font-weight:800; color:var(--purple);}
-
-  .cards{padding:6px 16px 0; display:flex; flex-direction:column; gap:14px;}
-  .card{background:#fff; border-radius:18px; padding:16px 16px 14px; box-shadow:0 3px 12px rgba(23,42,74,.08);
-    border-left:6px solid var(--purple); position:relative;}
-  .card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
-  .card .time{font-size:16.5px; font-weight:800; color:var(--pink); line-height:1.35;}
-  .card .badge{flex:none; font-size:12px; font-weight:800; color:#5b21b6; background:#ede9fe;
-    padding:5px 11px; border-radius:999px;}
-  .card h3{font-size:18.5px; margin:8px 0 4px; line-height:1.4; color:var(--ink); font-weight:800;}
-  .card .addr{font-size:14.5px; color:var(--gray); line-height:1.45;}
-  .card .desc{font-size:14.5px; color:#44536b; line-height:1.55; margin-top:6px;}
-  .card .warn{margin-top:10px; background:var(--warn-bg); color:var(--warn-fg); font-weight:700;
-    font-size:13.5px; padding:8px 12px; border-radius:10px; line-height:1.45;}
-  .card .btns{display:flex; gap:8px; margin-top:12px;}
-  .card .btns a{flex:1; text-align:center; text-decoration:none; font-weight:800; font-size:15.5px;
-    padding:12px 6px; border-radius:12px;}
-  .btn-call{background:linear-gradient(90deg,var(--pink),var(--purple)); color:#fff;}
-  .btn-map{background:#e3ebfa; color:var(--navy); border:1px solid #c9d8f5;}
+  .menu-grid{display:grid; grid-template-columns:1fr 1fr; gap:11px; padding:0 16px;}
+  .menu-tile{
+    display:block; text-decoration:none; border-radius:20px; padding:18px 15px 15px; color:#fff;
+    box-shadow:0 8px 20px rgba(10,20,46,.22); position:relative; overflow:hidden;
+  }
+  .menu-tile:active{transform:scale(.97);}
+  .menu-tile::after{content:""; position:absolute; inset:0;
+    background:radial-gradient(90% 60% at 90% 0%, rgba(255,255,255,.22) 0%, rgba(255,255,255,0) 55%);}
+  .menu-tile .ic{font-size:30px; display:block; margin-bottom:9px; position:relative; z-index:1;}
+  .menu-tile .t{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
+    font-size:19px; line-height:1.25; position:relative; z-index:1;}
+  .menu-tile .d{font-size:12.5px; font-weight:600; color:rgba(255,255,255,.85); margin-top:4px;
+    line-height:1.4; position:relative; z-index:1;}
+  .menu-tile.wide{grid-column:1 / -1;}
+  .tile-music{background:linear-gradient(140deg,#3b0f2a,#7c1d52 55%,#e9498a);}
+  .tile-karaoke{background:linear-gradient(140deg,#1c1040,#4c1d95 55%,#8b5cf6);}
+  .tile-food{background:linear-gradient(140deg,#0b2a1c,#14663c 55%,#22a35a);}
+  .tile-home{background:linear-gradient(140deg,#231a02,#8a6d1c 45%,#c9a227);}
 
   .link-list{display:flex; flex-direction:column; gap:10px; padding:0 16px;}
   .link-btn{
-    display:flex; align-items:center; gap:12px; background:#fff; border:1px solid #dde5f0;
-    border-radius:16px; padding:15px 16px; text-decoration:none; color:var(--navy);
-    box-shadow:0 2px 8px rgba(23,42,74,.06); font-size:16.5px; font-weight:800;
+    display:flex; align-items:center; gap:13px; background:linear-gradient(180deg,#ffffff,#f7f9fd);
+    border:1px solid #dde5f0; border-radius:18px; padding:16px;
+    text-decoration:none; color:var(--navy);
+    box-shadow:0 4px 14px rgba(23,42,74,.08); font-size:17px; font-weight:900; min-height:64px;
   }
   .link-btn:active{transform:scale(.98);}
-  .link-btn .ic{font-size:22px; flex:none;}
+  .link-btn .ic{
+    font-size:21px; flex:none; width:46px; height:46px; border-radius:14px;
+    display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(140deg,#fdf3d7,#f6e3a1); box-shadow:inset 0 0 0 1px rgba(201,162,39,.4);
+  }
+  .link-btn.map .ic{background:linear-gradient(140deg,#e2ecfd,#c9dcfb); box-shadow:inset 0 0 0 1px rgba(59,130,246,.35);}
   .link-btn .sub{display:block; font-size:12.5px; font-weight:600; color:var(--gray); margin-top:2px;}
-  .link-btn .arrow{margin-left:auto; color:var(--purple); font-size:18px; flex:none;}
-  .link-btn.yt{border-left:6px solid #e9498a;}
-  .link-btn.map{border-left:6px solid var(--blue);}
+  .link-btn .arrow{margin-left:auto; color:var(--gold-dark); font-size:22px; font-weight:900; flex:none;}
 
-  footer{margin:28px 20px 0; text-align:center; color:var(--gray); font-size:13px; line-height:1.7;}
-  footer .ad{background:#ede9fe; border-radius:14px; padding:12px; color:#4c1d95; font-weight:700;}
-  footer .ad a{color:#6d28d9; font-weight:800; text-decoration:none;}
+  .flyer-card{margin:0 16px; background:#fff; border-radius:22px; padding:12px;
+    box-shadow:0 12px 30px rgba(10,20,46,.18);
+    background-image:linear-gradient(#fff,#fff),linear-gradient(140deg,var(--gold2),var(--gold),var(--gold-dark));
+    background-origin:border-box; background-clip:padding-box,border-box;
+    border:3px solid transparent;}
+  .flyer-card img{display:block; width:100%; height:auto; border-radius:14px;}
+  .flyer-btns{display:flex; flex-direction:column; gap:9px; margin:14px 16px 0;}
+  .call-btn{
+    display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none;
+    font-weight:900; font-size:16.5px; padding:15px 12px; border-radius:14px; min-height:56px;
+  }
+  .call-btn.main{background:linear-gradient(135deg,#e9c95c,#c9a227 55%,#a37f14); color:#231a02;
+    box-shadow:0 8px 18px rgba(201,162,39,.4), inset 0 1px 0 rgba(255,255,255,.5); font-size:18px;}
+  .call-btn.mail{background:linear-gradient(90deg,var(--pink),var(--purple)); color:#fff;
+    box-shadow:0 8px 18px rgba(139,92,246,.35);}
+  .call-grid{display:grid; grid-template-columns:1fr 1fr; gap:9px;}
+  .call-btn.sub{background:#e9effa; color:var(--navy); border:1px solid #c9d8f5; font-size:15.5px; padding:13px 8px;}
+
+  .backbar{position:sticky; top:0; z-index:5; background:rgba(237,241,247,.95); backdrop-filter:blur(6px);
+    padding:12px 16px 8px; display:flex; align-items:center; gap:10px;}
+  .backbtn{border:none; background:linear-gradient(140deg,#172a4a,#27356b); color:#fff; font-size:15px; font-weight:800;
+    padding:10px 17px; border-radius:999px; cursor:pointer; font-family:inherit;
+    box-shadow:0 4px 12px rgba(23,42,74,.3);}
+  .backbar .rtitle{font-size:17px; font-weight:900; color:var(--navy);}
+  .backbar .rbrand{font-size:12px; font-weight:900; color:var(--gold-dark); letter-spacing:.04em;}
+
+  .cards{padding:6px 16px 0; display:flex; flex-direction:column; gap:14px;}
+  .card{background:#fff; border-radius:20px; padding:17px 16px 15px;
+    box-shadow:0 6px 18px rgba(23,42,74,.10);
+    border-left:6px solid var(--purple); position:relative;}
+  .card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px;}
+  .card .time{font-size:17px; font-weight:900; color:var(--pink); line-height:1.35;}
+  .card .badge{flex:none; font-size:12px; font-weight:800; color:#5b21b6; background:#ede9fe;
+    padding:5px 11px; border-radius:999px;}
+  .card h3{font-size:19px; margin:8px 0 4px; line-height:1.4; color:var(--ink); font-weight:900;}
+  .card .addr{font-size:14.5px; color:var(--gray); line-height:1.45; font-weight:600;}
+  .card .desc{font-size:14.5px; color:#44536b; line-height:1.55; margin-top:6px;}
+  .card .warn{margin-top:10px; background:var(--warn-bg); color:var(--warn-fg); font-weight:700;
+    font-size:13.5px; padding:9px 12px; border-radius:10px; line-height:1.45;}
+  .card .btns{display:flex; gap:8px; margin-top:13px;}
+  .card .btns a{flex:1; text-align:center; text-decoration:none; font-weight:900; font-size:16px;
+    padding:14px 6px; border-radius:13px;}
+  .btn-call{background:linear-gradient(90deg,var(--pink),var(--purple)); color:#fff;
+    box-shadow:0 5px 14px rgba(139,92,246,.35);}
+  .btn-map{background:#e3ebfa; color:var(--navy); border:1px solid #c9d8f5;}
+
+  footer{margin:30px 20px 0; text-align:center; color:var(--gray); font-size:13px; line-height:1.7;}
+  footer .ad{background:linear-gradient(140deg,#fdf6dd,#f9ecc0); border:1px solid rgba(201,162,39,.45);
+    border-radius:16px; padding:14px; color:#5c4a08; font-weight:700;
+    box-shadow:0 4px 14px rgba(201,162,39,.18);}
+  footer .ad a{color:var(--gold-dark); font-weight:900; text-decoration:none;}
   .hidden{display:none !important;}
 </style>
 </head>
@@ -108,41 +181,67 @@
 <div class="wrap">
 
   <header>
-    <span class="kicker">지역명114 PREMIUM · 전부 무료</span>
+    <span class="kicker">✦ 지역명114 PREMIUM · 전부 무료</span>
     <h1 id="app-title">미전국과 캐나다 지역 무료나눔, 본인 지역을 확인하세요 !!</h1>
     <div class="dateline"><span id="date-label">12월 23일 수요일</span> · <b id="event-label">내일 12월 24일 목요일 행사</b></div>
     <br><a class="sitepill" href="https://usanamgaju114.com">usanamgaju114.com</a>
     <div class="total" id="total-line"></div>
   </header>
 
-  <!-- 홈: 지역 선택 -->
+  <!-- 홈: 지역 선택 + 프리미엄 메뉴 -->
   <main id="view-home">
     <div class="section-title">👇 본인 지역을 눌러주세요</div>
     <div class="grid" id="region-grid"></div>
 
-    <div class="section-title">🎵 노래 듣기 (유튜브)</div>
-    <div class="link-list">
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=hunting%20world%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">🎧</span><span>Hunting World 노래<span class="sub">유튜브에서 바로 검색해서 들어요</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%95%9C%EA%B5%AD%20%EC%9D%B8%EA%B8%B0%20%EA%B0%80%EC%9A%94" target="_blank" rel="noopener"><span class="ic">🎵</span><span>한국 인기 가요<span class="sub">요즘 인기 있는 가요 모음</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=7080%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">📻</span><span>7080 추억의 노래<span class="sub">그 시절 그 노래</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%A9%94%EB%93%A4%EB%A6%AC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>트로트 메들리<span class="sub">신나는 트로트 연속 듣기</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%AA%A8%EC%9D%8C" target="_blank" rel="noopener"><span class="ic">🙏</span><span>찬양 모음<span class="sub">은혜로운 찬양 연속 듣기</span></span><span class="arrow">›</span></a>
+    <div class="section-title">✦ 프리미엄 메뉴</div>
+    <p class="section-sub">노래·노래방·식당 찾기·한국 아파트 분양까지 한곳에</p>
+    <div class="menu-grid">
+      <a class="menu-tile tile-music" href="#sec-music"><span class="ic">🎵</span><span class="t">유튜브 노래</span><span class="d">인기 가요·7080·트로트·찬양</span></a>
+      <a class="menu-tile tile-karaoke" href="#sec-karaoke"><span class="ic">🎤</span><span class="t">노래방</span><span class="d">유튜브 반주로 집에서 노래방</span></a>
+      <a class="menu-tile tile-food" href="#sec-food"><span class="ic">🍽️</span><span class="t">미전국 식당 찾기</span><span class="d">내 근처 한식당·한국 마트·한인 교회</span></a>
+      <a class="menu-tile tile-home" href="#sec-flyer"><span class="ic">🏠</span><span class="t">한국 아파트 분양</span><span class="d">A JAMAIS KHOMEUSA 전단 보기</span></a>
     </div>
 
-    <div class="section-title">🎤 노래방 (유튜브 반주)</div>
+    <div class="section-title" id="sec-music">🎵 유튜브 노래</div>
     <div class="link-list">
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EB%B0%98%EC%A3%BC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>노래방 반주<span class="sub">반주만 나오는 노래방 영상</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EC%9D%B8%EA%B8%B0%EA%B3%A1" target="_blank" rel="noopener"><span class="ic">🔥</span><span>노래방 인기곡<span class="sub">많이 부르는 인기곡 반주</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">🎶</span><span>트로트 노래방<span class="sub">트로트 반주 모음</span></span><span class="arrow">›</span></a>
-      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">⛪</span><span>찬양 노래방<span class="sub">찬양 반주로 따라 불러요</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=hunting%20world%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">🎧</span><span>Hunting World 노래<span class="sub">유튜브에서 바로 검색해서 들어요</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%95%9C%EA%B5%AD%20%EC%9D%B8%EA%B8%B0%20%EA%B0%80%EC%9A%94" target="_blank" rel="noopener"><span class="ic">🎵</span><span>한국 인기 가요<span class="sub">요즘 인기 있는 가요 모음</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=7080%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">📻</span><span>7080 추억의 노래<span class="sub">그 시절 그 노래</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%A9%94%EB%93%A4%EB%A6%AC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>트로트 메들리<span class="sub">신나는 트로트 연속 듣기</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%AA%A8%EC%9D%8C" target="_blank" rel="noopener"><span class="ic">🙏</span><span>찬양 모음<span class="sub">은혜로운 찬양 연속 듣기</span></span><span class="arrow">›</span></a>
     </div>
 
-    <div class="section-title">🍽️ 미전국 식당 찾기</div>
+    <div class="section-title" id="sec-karaoke">🎤 노래방 (유튜브 반주)</div>
+    <div class="link-list">
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EB%B0%98%EC%A3%BC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>노래방 반주<span class="sub">반주만 나오는 노래방 영상</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EC%9D%B8%EA%B8%B0%EA%B3%A1" target="_blank" rel="noopener"><span class="ic">🔥</span><span>노래방 인기곡<span class="sub">많이 부르는 인기곡 반주</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">🎶</span><span>트로트 노래방<span class="sub">트로트 반주 모음</span></span><span class="arrow">›</span></a>
+      <a class="link-btn" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">⛪</span><span>찬양 노래방<span class="sub">찬양 반주로 따라 불러요</span></span><span class="arrow">›</span></a>
+    </div>
+
+    <div class="section-title" id="sec-food">🍽️ 미전국 식당 찾기</div>
     <div class="link-list">
       <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener"><span class="ic">🍚</span><span>내 근처 한식당<span class="sub">지금 있는 곳에서 가까운 한식당</span></span><span class="arrow">›</span></a>
       <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EA%B5%AD%20%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener"><span class="ic">🛒</span><span>내 근처 한국 마트<span class="sub">가까운 한인 마트 찾기</span></span><span class="arrow">›</span></a>
       <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener"><span class="ic">🍽️</span><span>내 근처 식당<span class="sub">주변 모든 식당 보기</span></span><span class="arrow">›</span></a>
       <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EC%9D%B8%20%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener"><span class="ic">⛪</span><span>내 근처 한인 교회<span class="sub">가까운 한인 교회 찾기</span></span><span class="arrow">›</span></a>
+    </div>
+
+    <div class="section-title" id="sec-flyer">🏠 한국 아파트 분양</div>
+    <p class="section-sub">A JAMAIS KHOMEUSA — 미주 전 지역 한국 아파트·오피하우스 분양 및 판매</p>
+    <div class="flyer-card">
+      <img src="khomeusa-flyer.jpg" alt="A JAMAIS KHOMEUSA — 미주 전 지역 한국 아파트·오피하우스 분양 및 판매, 인플루언서·유튜버·에이전트 모집 전단" loading="lazy">
+    </div>
+    <div class="flyer-btns">
+      <a class="call-btn main" href="tel:+12138121000">📞 대표 전화 213-812-1000</a>
+      <a class="call-btn mail" href="mailto:khomeusa@gmail.com">✉️ 이메일 khomeusa@gmail.com</a>
+      <div class="call-grid">
+        <a class="call-btn sub" href="tel:+16469963673">📞 646-996-3673</a>
+        <a class="call-btn sub" href="tel:+12142496655">📞 214-249-6655</a>
+        <a class="call-btn sub" href="tel:+17038141010">📞 703-814-1010</a>
+        <a class="call-btn sub" href="tel:+16786782002">📞 678-678-2002</a>
+        <a class="call-btn sub" href="tel:+17705735911">📞 770-573-5911</a>
+      </div>
     </div>
   </main>
 
