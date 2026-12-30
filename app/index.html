@@ -85,6 +85,19 @@
   .btn-call{background:linear-gradient(90deg,var(--pink),var(--purple)); color:#fff;}
   .btn-map{background:#e3ebfa; color:var(--navy); border:1px solid #c9d8f5;}
 
+  .link-list{display:flex; flex-direction:column; gap:10px; padding:0 16px;}
+  .link-btn{
+    display:flex; align-items:center; gap:12px; background:#fff; border:1px solid #dde5f0;
+    border-radius:16px; padding:15px 16px; text-decoration:none; color:var(--navy);
+    box-shadow:0 2px 8px rgba(23,42,74,.06); font-size:16.5px; font-weight:800;
+  }
+  .link-btn:active{transform:scale(.98);}
+  .link-btn .ic{font-size:22px; flex:none;}
+  .link-btn .sub{display:block; font-size:12.5px; font-weight:600; color:var(--gray); margin-top:2px;}
+  .link-btn .arrow{margin-left:auto; color:var(--purple); font-size:18px; flex:none;}
+  .link-btn.yt{border-left:6px solid #e9498a;}
+  .link-btn.map{border-left:6px solid var(--blue);}
+
   footer{margin:28px 20px 0; text-align:center; color:var(--gray); font-size:13px; line-height:1.7;}
   footer .ad{background:#ede9fe; border-radius:14px; padding:12px; color:#4c1d95; font-weight:700;}
   footer .ad a{color:#6d28d9; font-weight:800; text-decoration:none;}
@@ -106,6 +119,31 @@
   <main id="view-home">
     <div class="section-title">👇 본인 지역을 눌러주세요</div>
     <div class="grid" id="region-grid"></div>
+
+    <div class="section-title">🎵 노래 듣기 (유튜브)</div>
+    <div class="link-list">
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=hunting%20world%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">🎧</span><span>Hunting World 노래<span class="sub">유튜브에서 바로 검색해서 들어요</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%95%9C%EA%B5%AD%20%EC%9D%B8%EA%B8%B0%20%EA%B0%80%EC%9A%94" target="_blank" rel="noopener"><span class="ic">🎵</span><span>한국 인기 가요<span class="sub">요즘 인기 있는 가요 모음</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=7080%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EB%85%B8%EB%9E%98" target="_blank" rel="noopener"><span class="ic">📻</span><span>7080 추억의 노래<span class="sub">그 시절 그 노래</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%A9%94%EB%93%A4%EB%A6%AC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>트로트 메들리<span class="sub">신나는 트로트 연속 듣기</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%AA%A8%EC%9D%8C" target="_blank" rel="noopener"><span class="ic">🙏</span><span>찬양 모음<span class="sub">은혜로운 찬양 연속 듣기</span></span><span class="arrow">›</span></a>
+    </div>
+
+    <div class="section-title">🎤 노래방 (유튜브 반주)</div>
+    <div class="link-list">
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EB%B0%98%EC%A3%BC" target="_blank" rel="noopener"><span class="ic">🎤</span><span>노래방 반주<span class="sub">반주만 나오는 노래방 영상</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EB%85%B8%EB%9E%98%EB%B0%A9%20%EC%9D%B8%EA%B8%B0%EA%B3%A1" target="_blank" rel="noopener"><span class="ic">🔥</span><span>노래방 인기곡<span class="sub">많이 부르는 인기곡 반주</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">🎶</span><span>트로트 노래방<span class="sub">트로트 반주 모음</span></span><span class="arrow">›</span></a>
+      <a class="link-btn yt" href="https://www.youtube.com/results?search_query=%EC%B0%AC%EC%96%91%20%EB%85%B8%EB%9E%98%EB%B0%A9" target="_blank" rel="noopener"><span class="ic">⛪</span><span>찬양 노래방<span class="sub">찬양 반주로 따라 불러요</span></span><span class="arrow">›</span></a>
+    </div>
+
+    <div class="section-title">🍽️ 미전국 식당 찾기</div>
+    <div class="link-list">
+      <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener"><span class="ic">🍚</span><span>내 근처 한식당<span class="sub">지금 있는 곳에서 가까운 한식당</span></span><span class="arrow">›</span></a>
+      <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EA%B5%AD%20%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener"><span class="ic">🛒</span><span>내 근처 한국 마트<span class="sub">가까운 한인 마트 찾기</span></span><span class="arrow">›</span></a>
+      <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%EC%8B%9D%EB%8B%B9" target="_blank" rel="noopener"><span class="ic">🍽️</span><span>내 근처 식당<span class="sub">주변 모든 식당 보기</span></span><span class="arrow">›</span></a>
+      <a class="link-btn map" href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%B4%20%EA%B7%BC%EC%B2%98%20%ED%95%9C%EC%9D%B8%20%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener"><span class="ic">⛪</span><span>내 근처 한인 교회<span class="sub">가까운 한인 교회 찾기</span></span><span class="arrow">›</span></a>
+    </div>
   </main>
 
   <!-- 지역 상세 -->

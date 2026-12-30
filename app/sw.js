@@ -1,5 +1,5 @@
 // 무료나눔114 앱 서비스워커 — 매일 갱신되는 데이터가 막히지 않도록 network-first 전략 사용
-var CACHE = 'nanum114-app-v1';
+var CACHE = 'nanum114-app-v2';
 var CORE = ['./', 'index.html', 'data.js', 'manifest.webmanifest', 'icon-192.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', function(e){
