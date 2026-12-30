@@ -65,7 +65,7 @@
   .section-title{
     font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
     font-size:20px; margin:28px 20px 12px; color:var(--navy); letter-spacing:.01em;
-    display:flex; align-items:center; gap:9px;
+    display:flex; align-items:center; gap:9px; scroll-margin-top:14px;
   }
   .section-title::after{content:""; flex:1; height:3px; border-radius:99px;
     background:linear-gradient(90deg,var(--gold),rgba(201,162,39,0));}
@@ -91,14 +91,15 @@
   .menu-tile{
     display:block; text-decoration:none; border-radius:20px; padding:18px 15px 15px; color:#fff;
     box-shadow:0 8px 20px rgba(10,20,46,.22); position:relative; overflow:hidden;
+    cursor:pointer; -webkit-tap-highlight-color:rgba(255,255,255,.25); touch-action:manipulation;
   }
   .menu-tile:active{transform:scale(.97);}
-  .menu-tile::after{content:""; position:absolute; inset:0;
+  .menu-tile::after{content:""; position:absolute; inset:0; pointer-events:none;
     background:radial-gradient(90% 60% at 90% 0%, rgba(255,255,255,.22) 0%, rgba(255,255,255,0) 55%);}
   .menu-tile .ic{font-size:30px; display:block; margin-bottom:9px; position:relative; z-index:1;}
-  .menu-tile .t{font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
+  .menu-tile .t{display:block; font-family:"Black Han Sans","Pretendard Variable",Pretendard,sans-serif; font-weight:400;
     font-size:19px; line-height:1.25; position:relative; z-index:1;}
-  .menu-tile .d{font-size:12.5px; font-weight:600; color:rgba(255,255,255,.85); margin-top:4px;
+  .menu-tile .d{display:block; font-size:12.5px; font-weight:600; color:rgba(255,255,255,.85); margin-top:4px;
     line-height:1.4; position:relative; z-index:1;}
   .menu-tile.wide{grid-column:1 / -1;}
   .tile-music{background:linear-gradient(140deg,#3b0f2a,#7c1d52 55%,#e9498a);}
@@ -347,6 +348,13 @@
     if (m){
       var r = data.filter(function(x){ return x.slug === m[1]; })[0];
       if (r){ showRegion(r); return; }
+    }
+    if (location.hash.indexOf('#sec-') === 0){
+      // 프리미엄 메뉴 타일의 섹션 앵커: 홈 화면만 보이게 하고, 스크롤은 브라우저 기본 앵커 동작에 맡긴다.
+      // 여기서 showHome()을 부르면 scrollTo(0,0) 때문에 타일을 눌러도 맨 위로 되돌아가 눌리지 않는 것처럼 보인다.
+      regionView.classList.add('hidden');
+      home.classList.remove('hidden');
+      return;
     }
     showHome();
   }
